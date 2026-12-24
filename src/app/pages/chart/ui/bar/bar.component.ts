@@ -1,11 +1,9 @@
 import {
   ChangeDetectionStrategy,
-  ChangeDetectorRef,
   Component,
   Input,
   OnChanges,
   SimpleChanges,
-  inject,
 } from '@angular/core';
 import { AreaPropertiesItem } from '../../../../shared/domain/models';
 
@@ -24,7 +22,6 @@ import { AreaPropertiesItem } from '../../../../shared/domain/models';
 })
 export class BarComponent implements OnChanges {
   @Input() data!: AreaPropertiesItem;
-  #cd = inject(ChangeDetectorRef);
 
   ddfWidth = 0;
   kmtWidth = 0;

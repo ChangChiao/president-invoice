@@ -14,7 +14,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
           }
         </ul>
       </nav>
-      <img class="building" src="assets/img/building.png" />
+      <img class="building" src="assets/img/building.png" alt="" />
     </div>
   `,
   styleUrls: ['./menu.component.scss'],

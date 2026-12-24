@@ -5,7 +5,6 @@ import {
   NgZone,
   inject,
 } from '@angular/core';
-import { Router } from '@angular/router';
 import { Message } from '../../domain/models';
 import { gsapZoom, wait } from '../../domain/utils';
 import { MessageComponent } from '../message/message.component';
@@ -32,7 +31,6 @@ import { MessageComponent } from '../message/message.component';
 })
 export class LoadingComponent implements AfterViewInit {
   #zone = inject(NgZone);
-  #router = inject(Router);
   messageList: Message[] = [
     {
       id: 'left-top',
