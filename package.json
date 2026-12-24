@@ -10,6 +10,7 @@
     "start": "nx serve",
     "build": "nx build",
     "test": "nx test",
+    "e2e": "nx e2e e2e",
     "commitlint": "commitlint",
     "lint-staged": "lint-staged",
     "prepare": "husky install"

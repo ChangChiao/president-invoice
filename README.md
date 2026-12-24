@@ -33,6 +33,19 @@ pnpm install
 pnpm start
 ```
 
+### 🧪 E2E Test
+
+```
+pnpm exec playwright install   # first time only
+pnpm e2e
+```
+
+Tests run against the production build. Set `BASE_URL` to test a deployed site:
+
+```
+BASE_URL=https://president-invoice.vercel.app pnpm e2e
+```
+
 ### 📁 Folder Structure
 
 ```
