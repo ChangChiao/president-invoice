@@ -18,6 +18,8 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import * as d3 from 'd3';
+// d3 7.9.2 起標示為無副作用，需明確引入才會有 selection.transition()
+import 'd3-transition';
 import type { FeatureCollection, Geometry } from 'geojson';
 import { debounceTime, distinctUntilChanged, fromEvent, map } from 'rxjs';
 import { feature } from 'topojson-client';
