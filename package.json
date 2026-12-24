@@ -13,7 +13,7 @@
     "e2e": "nx e2e e2e",
     "commitlint": "commitlint",
     "lint-staged": "lint-staged",
-    "prepare": "husky install"
+    "prepare": "husky"
   },
   "private": true,
   "dependencies": {
@@ -50,8 +50,8 @@
     "@angular/cli": "22.3.2",
     "@angular/compiler-cli": "22.3.4",
     "@angular/language-service": "22.3.4",
-    "@commitlint/cli": "^18.2.0",
-    "@commitlint/config-conventional": "^18.1.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@nx/devkit": "23.3.3",
     "@nx/eslint": "23.3.3",
     "@nx/eslint-plugin": "23.3.3",
@@ -61,8 +61,8 @@
     "@nx/workspace": "23.3.3",
     "@playwright/test": "^1.36.0",
     "@schematics/angular": "22.3.2",
-    "@swc-node/register": "1.11.1",
-    "@swc/core": "1.15.8",
+    "@swc-node/register": "1.12.1",
+    "@swc/core": "1.16.32",
     "@types/d3": "^7.4.3",
     "@types/d3-selection": "^3.0.10",
     "@types/geojson": "^7946.0.13",
@@ -76,18 +76,16 @@
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-playwright": "^2.12.3",
-    "husky": "^8.0.0",
-    "jest": "30.4.2",
-    "jest-environment-jsdom": "30.4.1",
+    "husky": "^9.1.7",
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2",
     "jest-preset-angular": "17.0.3",
-    "jsonc-eslint-parser": "^2.1.0",
-    "lint-staged": "^15.0.2",
+    "jsonc-eslint-parser": "^3.3.2",
+    "lint-staged": "^17.7.1",
     "nx": "23.3.3",
-    "nx-stylelint": "^19.0.0",
-    "prettier": "^2.6.2",
-    "stylelint": "^17.0.0",
+    "prettier": "^3.10.3",
     "ts-jest": "^29.1.0",
-    "ts-node": "10.9.1",
+    "ts-node": "10.9.2",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.58.0"
   },
@@ -105,9 +103,6 @@
   "lint-staged": {
     "*.{js,ts,html}": [
       "pnpm nx format:write --uncommitted --parallel"
-    ],
-    "*.scss": [
-      "pnpm nx affected --target=stylelint"
     ]
   }
 }
