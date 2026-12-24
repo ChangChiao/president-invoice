@@ -44,9 +44,9 @@ import { AppComponentStore } from '../../../../shared/domain/store';
           <mat-label> 縣/市 </mat-label>
           <mat-select formControlName="county">
             @for (area of countyDropdown(); track area) {
-            <mat-option [value]="area.id">
-              {{ area.name }}
-            </mat-option>
+              <mat-option [value]="area.id">
+                {{ area.name }}
+              </mat-option>
             }
           </mat-select>
         </mat-form-field>
@@ -54,9 +54,9 @@ import { AppComponentStore } from '../../../../shared/domain/store';
           <mat-label> 鄉/鎮 </mat-label>
           <mat-select formControlName="town">
             @for (area of townDropdown(); track area) {
-            <mat-option [value]="area.id">
-              {{ area.name }}
-            </mat-option>
+              <mat-option [value]="area.id">
+                {{ area.name }}
+              </mat-option>
             }
           </mat-select>
         </mat-form-field>
@@ -133,7 +133,7 @@ export class SearchComponent implements OnChanges {
   constructor() {
     this.countyFormControl?.valueChanges.subscribe((value) => {
       const filterArray = this.townList().filter((item) =>
-        item.id.includes(value)
+        item.id.includes(value),
       );
 
       this.townDropdown.set(filterArray);

@@ -81,7 +81,7 @@ export class OverviewComponent {
           if (!value) {
             await this.handleLoading();
           }
-        })
+        }),
       )
       .subscribe();
   }

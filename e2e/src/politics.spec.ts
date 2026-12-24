@@ -16,7 +16,7 @@ test.describe('候選人政見', () => {
       await expect(page).toHaveURL(`/politics?id=${id}`);
       await expect(page.getByRole('tab', { name })).toHaveAttribute(
         'aria-selected',
-        'true'
+        'true',
       );
       await expect(page.getByRole('tabpanel')).toContainText(`${name}政見`);
     });

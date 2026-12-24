@@ -60,7 +60,7 @@ test.describe('手機版', () => {
     await expect(page.locator('svg.map path.county')).toHaveCount(22);
 
     const overflow = await page.evaluate(
-      () => document.documentElement.scrollWidth - window.innerWidth
+      () => document.documentElement.scrollWidth - window.innerWidth,
     );
     expect(overflow).toBeLessThanOrEqual(0);
   });

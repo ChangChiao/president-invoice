@@ -40,7 +40,7 @@ import { MenuComponent } from '../menu/menu.component';
       </div>
     </header>
     @if (isOpenMenu) {
-    <invoice-menu></invoice-menu>
+      <invoice-menu></invoice-menu>
     }
   `,
   styleUrls: ['./header.component.scss'],

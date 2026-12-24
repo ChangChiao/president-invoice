@@ -22,7 +22,7 @@ function initializeAppFactory(service: AppService, store: AppComponentStore) {
         store.setVoteData({ county, town, village });
       }),
       // finalize(() => store.setLoading(false)),
-      catchError(() => EMPTY)
+      catchError(() => EMPTY),
     );
 }
 
@@ -34,7 +34,7 @@ export const appConfig: ApplicationConfig = {
     provideAppInitializer(() => {
       const initializerFn = initializeAppFactory(
         inject(AppService),
-        inject(AppComponentStore)
+        inject(AppComponentStore),
       );
       return initializerFn();
     }),

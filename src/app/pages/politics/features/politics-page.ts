@@ -20,40 +20,40 @@ import { webBreakpoint } from '../../../shared/domain/configs';
       [selectedIndex]="selectedIndex()"
     >
       @for (politic of politicsList; track politic.type) {
-      <mat-tab [label]="politic.name">
-        <div class="politic-group">
-          <div class="politic-header">
-            <img
-              class="politic-header-avatar"
-              src="assets/img/{{ politic.type }}-bw.png"
-              alt="avatar"
-            />
-            <div
-              [class]="politic.type"
-              class="politic-header-bar global-section-title-md"
-            >
+        <mat-tab [label]="politic.name">
+          <div class="politic-group">
+            <div class="politic-header">
               <img
-                class="politic-header-icon"
-                src="assets/icons/{{ politic.type }}-logo.svg"
-                alt="icon"
+                class="politic-header-avatar"
+                src="assets/img/{{ politic.type }}-bw.png"
+                alt="avatar"
               />
-              {{ politic.name }}政見
+              <div
+                [class]="politic.type"
+                class="politic-header-bar global-section-title-md"
+              >
+                <img
+                  class="politic-header-icon"
+                  src="assets/icons/{{ politic.type }}-logo.svg"
+                  alt="icon"
+                />
+                {{ politic.name }}政見
+              </div>
+            </div>
+            <div class="politic-list global-section-title-sm">
+              @for (item of politic.politics; track item.title) {
+                <div class="politic-list-item" [class]="politic.type">
+                  <div class="politic-list-item-title" [class]="politic.type">
+                    {{ item.title }}
+                  </div>
+                  <div class="politic-list-item-content">
+                    {{ item.content }}
+                  </div>
+                </div>
+              }
             </div>
           </div>
-          <div class="politic-list global-section-title-sm">
-            @for (item of politic.politics; track item.title) {
-            <div class="politic-list-item" [class]="politic.type">
-              <div class="politic-list-item-title" [class]="politic.type">
-                {{ item.title }}
-              </div>
-              <div class="politic-list-item-content">
-                {{ item.content }}
-              </div>
-            </div>
-            }
-          </div>
-        </div>
-      </mat-tab>
+        </mat-tab>
       }
     </mat-tab-group>
   `,

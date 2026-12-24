@@ -80,11 +80,12 @@ import { webBreakpoint } from './../../../../shared/domain/configs/breakPoint';
       </div>
       <div id="collapse-content"></div>
       @if (areaPoint()) {
-      <button (click)="goBackArea()" class="map-back" mat-icon-button>
-        <mat-icon fontIcon="arrow_back"></mat-icon>
-      </button>
-      } @if (isLoading()) {
-      <invoice-spinner></invoice-spinner>
+        <button (click)="goBackArea()" class="map-back" mat-icon-button>
+          <mat-icon fontIcon="arrow_back"></mat-icon>
+        </button>
+      }
+      @if (isLoading()) {
+        <invoice-spinner></invoice-spinner>
       }
     </div>
   `,
@@ -152,7 +153,7 @@ export class MapComponent implements AfterViewInit, OnChanges, OnDestroy {
     takeUntilDestroyed(),
     debounceTime(250),
     map(() => window.innerWidth),
-    distinctUntilChanged()
+    distinctUntilChanged(),
   );
 
   get prevChildType() {
@@ -501,7 +502,7 @@ export class MapComponent implements AfterViewInit, OnChanges, OnDestroy {
   createTown(data: MapGeometryData) {
     const townList =
       this.townData?.features.filter(
-        (item) => item?.properties?.['countyId'] == data.id
+        (item) => item?.properties?.['countyId'] == data.id,
       ) || [];
     this.createMapArea('town', townList);
   }
@@ -509,7 +510,7 @@ export class MapComponent implements AfterViewInit, OnChanges, OnDestroy {
   toVillage(data: MapGeometryData) {
     const villages =
       this.villageData?.features.filter(
-        (i) => i.properties.townId == data.id
+        (i) => i.properties.townId == data.id,
       ) || [];
     this.createMapArea('village', villages);
   }
@@ -538,13 +539,13 @@ export class MapComponent implements AfterViewInit, OnChanges, OnDestroy {
       { x: translateObj.x, y: translateObj.y, scale },
       () => {
         this.switchAreaFlag = false;
-      }
+      },
     );
   }
 
   transformSVGgElement(
     { x, y, scale }: Record<string, number>,
-    callback?: () => void
+    callback?: () => void,
   ) {
     this.g
       .transition()

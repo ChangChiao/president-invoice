@@ -13,36 +13,36 @@ export class IconRegistryService {
     this.#matIconRegistry.addSvgIcon(
       'search',
       this.#domSanitizer.bypassSecurityTrustResourceUrl(
-        '../assets/icons/search-btn.svg'
-      )
+        '../assets/icons/search-btn.svg',
+      ),
     );
 
     this.#matIconRegistry.addSvgIcon(
       'info',
       this.#domSanitizer.bypassSecurityTrustResourceUrl(
-        '../assets/icons/info.svg'
-      )
+        '../assets/icons/info.svg',
+      ),
     );
 
     this.#matIconRegistry.addSvgIcon(
       'ddp',
       this.#domSanitizer.bypassSecurityTrustResourceUrl(
-        '../assets/icons/ddp-logo.svg'
-      )
+        '../assets/icons/ddp-logo.svg',
+      ),
     );
 
     this.#matIconRegistry.addSvgIcon(
       'kmt',
       this.#domSanitizer.bypassSecurityTrustResourceUrl(
-        '../assets/icons/kmt-logo.svg'
-      )
+        '../assets/icons/kmt-logo.svg',
+      ),
     );
 
     this.#matIconRegistry.addSvgIcon(
       'pfp',
       this.#domSanitizer.bypassSecurityTrustResourceUrl(
-        '../assets/icons/pfp-logo.svg'
-      )
+        '../assets/icons/pfp-logo.svg',
+      ),
     );
   }
 }

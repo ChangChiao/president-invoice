@@ -63,7 +63,7 @@ export class ChartPage {
           previous = current;
           return isSettled;
         },
-        { intervals: [300] }
+        { intervals: [300] },
       )
       .toBe(true);
     return previous;
