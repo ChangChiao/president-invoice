@@ -16,7 +16,14 @@ import { wait } from './../../../shared/domain/utils/wait';
     <div class="overview-container">
       <invoice-building></invoice-building>
       <div class="candidate-group">
-        <div class="candidate candidate-kmt" (click)="redirect('kmt')">
+        <div
+          class="candidate candidate-kmt"
+          role="link"
+          tabindex="0"
+          aria-label="查看韓國瑜政見"
+          (click)="redirect('kmt')"
+          (keydown.enter)="redirect('kmt')"
+        >
           <img
             class="portrait"
             src="assets/svg/kmt-portrait.svg"
@@ -24,7 +31,14 @@ import { wait } from './../../../shared/domain/utils/wait';
           />
           <img class="more" src="assets/svg/kmt_btn.svg" alt="btn" />
         </div>
-        <div class="candidate candidate-ddp" (click)="redirect('ddp')">
+        <div
+          class="candidate candidate-ddp"
+          role="link"
+          tabindex="0"
+          aria-label="查看蔡英文政見"
+          (click)="redirect('ddp')"
+          (keydown.enter)="redirect('ddp')"
+        >
           <img class="more" src="assets/svg/ddp_btn.svg" alt="btn" />
           <img
             class="portrait"
@@ -32,7 +46,14 @@ import { wait } from './../../../shared/domain/utils/wait';
             alt="candidate"
           />
         </div>
-        <div class="candidate candidate-pfp" (click)="redirect('pfp')">
+        <div
+          class="candidate candidate-pfp"
+          role="link"
+          tabindex="0"
+          aria-label="查看宋楚瑜政見"
+          (click)="redirect('pfp')"
+          (keydown.enter)="redirect('pfp')"
+        >
           <img
             class="portrait"
             src="assets/svg/pfp-portrait.svg"

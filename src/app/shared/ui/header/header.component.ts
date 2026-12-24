@@ -28,7 +28,13 @@ import { MenuComponent } from '../menu/menu.component';
       <div
         class="hamburger"
         [ngClass]="{ active: isOpenMenu }"
+        role="button"
+        tabindex="0"
+        aria-label="選單"
+        [attr.aria-expanded]="isOpenMenu"
         (click)="handleClickMenu()"
+        (keydown.enter)="handleClickMenu()"
+        (keydown.space)="$event.preventDefault(); handleClickMenu()"
       >
         <span></span>
       </div>

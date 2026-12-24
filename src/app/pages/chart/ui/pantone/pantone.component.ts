@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
   blueList,
   greenList,
@@ -22,6 +22,7 @@ import {
       }
     </div>
   `,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   styleUrls: ['./pantone.component.scss'],
 })
 export class PantoneComponent {

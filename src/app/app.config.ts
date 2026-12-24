@@ -1,4 +1,4 @@
-import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClient, withXhr } from '@angular/common/http';
 import {
   ApplicationConfig,
   inject,
@@ -30,7 +30,7 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideRouter(appRoutes, withViewTransitions()),
     provideAnimations(),
-    provideHttpClient(),
+    provideHttpClient(withXhr()),
     provideAppInitializer(() => {
       const initializerFn = initializeAppFactory(
         inject(AppService),
