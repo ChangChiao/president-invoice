@@ -49,7 +49,7 @@ importers:
         version: 22.0.1(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2)
       '@nx/angular':
         specifier: 23.3.3
-        version: 23.3.3(67b7036ee756faccb31f0c029323dd3a)
+        version: 23.3.3(a13fd24b67efeeee96339e4523914186)
       d3:
         specifier: ^7.8.5
         version: 7.9.2
@@ -75,12 +75,15 @@ importers:
         specifier: 0.16.4
         version: 0.16.4
     devDependencies:
+      '@angular-devkit/architect':
+        specifier: 0.2203.2
+        version: 0.2203.2(chokidar@6.0.1)
       '@angular-devkit/core':
         specifier: 22.3.2
-        version: 22.3.2(chokidar@6.0.0)
+        version: 22.3.2(chokidar@6.0.1)
       '@angular-devkit/schematics':
         specifier: 22.3.2
-        version: 22.3.2(chokidar@6.0.0)
+        version: 22.3.2(chokidar@6.0.1)
       '@angular-eslint/eslint-plugin':
         specifier: 22.9.0
         version: 22.9.0(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
@@ -95,7 +98,7 @@ importers:
         version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@types/node@22.20.8)(istanbul-lib-instrument@6.0.3)(jiti@2.7.0)(less@4.9.1)(oxc-resolver@11.25.1)(postcss@8.5.35)(rollup@4.71.1)(stylus@0.64.0)(terser@5.51.4)(tslib@2.9.1)(typescript@6.0.3)(yaml@2.9.1)
       '@angular/cli':
         specifier: 22.3.2
-        version: 22.3.2(@types/node@22.20.8)(chokidar@6.0.0)
+        version: 22.3.2(@types/node@22.20.8)(chokidar@6.0.1)
       '@angular/compiler-cli':
         specifier: 22.3.4
         version: 22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)
@@ -134,7 +137,7 @@ importers:
         version: 1.66.1
       '@schematics/angular':
         specifier: 22.3.2
-        version: 22.3.2(chokidar@6.0.0)
+        version: 22.3.2(chokidar@6.0.1)
       '@swc-node/register':
         specifier: 1.12.1
         version: 1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.23))(@swc/types@0.1.28)(typescript@6.0.3)
@@ -170,7 +173,7 @@ importers:
         version: 8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       angular-eslint:
         specifier: ^22.0.0
-        version: 22.9.0(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript-eslint@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(typescript@6.0.3)
+        version: 22.9.0(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript-eslint@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(typescript@6.0.3)
       eslint:
         specifier: 9.39.5
         version: 9.39.5(jiti@2.7.0)
@@ -7983,12 +7986,19 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/build-angular@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@rspack/core@1.6.8(@swc/helpers@0.5.23))(@swc/core@1.16.32(@swc/helpers@0.5.23))(@types/node@22.20.8)(chokidar@6.0.0)(jiti@2.7.0)(oxc-resolver@11.25.1)(rollup@4.71.1)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(typescript@6.0.3)(yaml@2.9.1)':
+  '@angular-devkit/architect@0.2203.2(chokidar@6.0.1)':
+    dependencies:
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      rxjs: 7.8.2
+    transitivePeerDependencies:
+      - chokidar
+
+  '@angular-devkit/build-angular@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@rspack/core@1.6.8(@swc/helpers@0.5.23))(@swc/core@1.16.32(@swc/helpers@0.5.23))(@types/node@22.20.8)(chokidar@6.0.1)(jiti@2.7.0)(oxc-resolver@11.25.1)(rollup@4.71.1)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(typescript@6.0.3)(yaml@2.9.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
-      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
-      '@angular-devkit/build-webpack': 0.2203.2(chokidar@6.0.0)(webpack-dev-server@6.1.0(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32)))(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32))
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
+      '@angular-devkit/build-webpack': 0.2203.2(chokidar@6.0.1)(webpack-dev-server@6.1.0(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32)))(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32))
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
       '@angular/build': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@types/node@22.20.8)(istanbul-lib-instrument@6.0.3)(jiti@2.7.0)(less@4.9.1)(oxc-resolver@11.25.1)(postcss@8.5.32)(rollup@4.71.1)(stylus@0.64.0)(terser@5.51.2)(tslib@2.9.1)(typescript@6.0.3)(yaml@2.9.1)
       '@angular/compiler-cli': 22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)
       '@babel/core': 8.1.0
@@ -8086,9 +8096,9 @@ snapshots:
       - yaml
     optional: true
 
-  '@angular-devkit/build-webpack@0.2203.2(chokidar@6.0.0)(webpack-dev-server@6.1.0(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32)))(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32))':
+  '@angular-devkit/build-webpack@0.2203.2(chokidar@6.0.1)(webpack-dev-server@6.1.0(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32)))(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32))':
     dependencies:
-      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
+      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
       rxjs: 7.8.2
       webpack: 5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.35)
       webpack-dev-server: 6.1.0(webpack@5.112.2(@swc/core@1.16.32(@swc/helpers@0.5.23))(esbuild@0.28.2)(postcss@8.5.32))
@@ -8107,9 +8117,20 @@ snapshots:
     optionalDependencies:
       chokidar: 6.0.0
 
-  '@angular-devkit/schematics@22.3.2(chokidar@6.0.0)':
+  '@angular-devkit/core@22.3.2(chokidar@6.0.1)':
     dependencies:
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
+      ajv: 8.20.0
+      ajv-formats: 3.0.1(ajv@8.20.0)
+      jsonc-parser: 3.3.1
+      picomatch: 4.0.7
+      rxjs: 7.8.2
+      source-map: 0.8.0
+    optionalDependencies:
+      chokidar: 6.0.1
+
+  '@angular-devkit/schematics@22.3.2(chokidar@6.0.1)':
+    dependencies:
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
       jsonc-parser: 3.3.1
       magic-string: 1.4.5
       ora: 10.0.0
@@ -8117,10 +8138,10 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-eslint/builder@22.9.0(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)':
+  '@angular-eslint/builder@22.9.0(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)':
     dependencies:
-      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
       eslint: 9.39.5(jiti@2.7.0)
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -8149,10 +8170,10 @@ snapshots:
       ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
 
-  '@angular-eslint/schematics@22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)':
+  '@angular-eslint/schematics@22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)':
     dependencies:
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
-      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.1)
       '@angular-eslint/eslint-plugin': 22.9.0(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       '@angular-eslint/eslint-plugin-template': 22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       ignore: 7.0.17
@@ -8318,15 +8339,15 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.9.1
 
-  '@angular/cli@22.3.2(@types/node@22.20.8)(chokidar@6.0.0)':
+  '@angular/cli@22.3.2(@types/node@22.20.8)(chokidar@6.0.1)':
     dependencies:
-      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
-      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.1)
       '@inquirer/prompts': 8.8.0(@types/node@22.20.8)
       '@listr2/prompt-adapter-inquirer': 4.3.4(@inquirer/prompts@8.8.0(@types/node@22.20.8))(@types/node@22.20.8)(listr2@11.4.1)
       '@modelcontextprotocol/server': 2.4.0
-      '@schematics/angular': 22.3.2(chokidar@6.0.0)
+      '@schematics/angular': 22.3.2(chokidar@6.0.1)
       jsonc-parser: 3.3.1
       listr2: 11.4.1
       npm-package-arg: 14.0.0
@@ -11063,16 +11084,16 @@ snapshots:
       '@node-rs/xxhash-win32-ia32-msvc': 1.7.8
       '@node-rs/xxhash-win32-x64-msvc': 1.7.8
 
-  '@nx/angular@23.3.3(67b7036ee756faccb31f0c029323dd3a)':
+  '@nx/angular@23.3.3(a13fd24b67efeeee96339e4523914186)':
     dependencies:
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
-      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.1)
       '@nx/devkit': 23.3.3(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.23))(@swc/types@0.1.28)(typescript@6.0.3))(@swc/core@1.16.32(@swc/helpers@0.5.23)))
       '@nx/eslint': 23.3.3(ecc24e92dc3f52b33b31af0eafee943c)
       '@nx/js': 23.3.3(@babel/traverse@7.29.20)(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.23))(@swc/types@0.1.28)(typescript@6.0.3))(@swc/core@1.16.32(@swc/helpers@0.5.23))(nx@23.3.3(@swc-node/register@1.12.1(@swc/core@1.16.32(@swc/helpers@0.5.23))(@swc/types@0.1.28)(typescript@6.0.3))(@swc/core@1.16.32(@swc/helpers@0.5.23)))
       '@nx/web': 23.3.3(0427f47a9cea7b1e8a810819c68de338)
       '@phenomnomnominal/tsquery': 6.2.0(typescript@6.0.3)
-      '@schematics/angular': 22.3.2(chokidar@6.0.0)
+      '@schematics/angular': 22.3.2(chokidar@6.0.1)
       '@typescript-eslint/type-utils': 8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       jsonc-parser: 3.3.1
       magic-string: 0.30.21
@@ -11082,7 +11103,7 @@ snapshots:
       semver: 7.8.6
       tslib: 2.9.1
     optionalDependencies:
-      '@angular-devkit/build-angular': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@rspack/core@1.6.8(@swc/helpers@0.5.23))(@swc/core@1.16.32(@swc/helpers@0.5.23))(@types/node@22.20.8)(chokidar@6.0.0)(jiti@2.7.0)(oxc-resolver@11.25.1)(rollup@4.71.1)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(typescript@6.0.3)(yaml@2.9.1)
+      '@angular-devkit/build-angular': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@rspack/core@1.6.8(@swc/helpers@0.5.23))(@swc/core@1.16.32(@swc/helpers@0.5.23))(@types/node@22.20.8)(chokidar@6.0.1)(jiti@2.7.0)(oxc-resolver@11.25.1)(rollup@4.71.1)(sass-embedded@1.108.2)(sass@1.108.2)(stylus@0.64.0)(typescript@6.0.3)(yaml@2.9.1)
       '@angular/build': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(@angular/platform-browser@22.3.4(@angular/animations@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)))(@types/node@22.20.8)(istanbul-lib-instrument@6.0.3)(jiti@2.7.0)(less@4.9.1)(oxc-resolver@11.25.1)(postcss@8.5.35)(rollup@4.71.1)(stylus@0.64.0)(terser@5.51.4)(tslib@2.9.1)(typescript@6.0.3)(yaml@2.9.1)
       '@nx/playwright': 23.3.3(2979fe9fd978470d4d482fac7c1fabd0)
       webpack-merge: 5.10.0
@@ -11874,10 +11895,10 @@ snapshots:
   '@rspack/lite-tapable@1.1.0':
     optional: true
 
-  '@schematics/angular@22.3.2(chokidar@6.0.0)':
+  '@schematics/angular@22.3.2(chokidar@6.0.1)':
     dependencies:
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
-      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.0)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.1)
       jsonc-parser: 3.3.1
       oxc-parser: 0.158.0
       typescript: 6.0.3
@@ -12631,14 +12652,14 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  angular-eslint@22.9.0(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript-eslint@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(typescript@6.0.3):
+  angular-eslint@22.9.0(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript-eslint@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(typescript@6.0.3):
     dependencies:
-      '@angular-devkit/core': 22.3.2(chokidar@6.0.0)
-      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.0)
-      '@angular-eslint/builder': 22.9.0(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
+      '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
+      '@angular-devkit/schematics': 22.3.2(chokidar@6.0.1)
+      '@angular-eslint/builder': 22.9.0(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       '@angular-eslint/eslint-plugin': 22.9.0(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       '@angular-eslint/eslint-plugin-template': 22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
-      '@angular-eslint/schematics': 22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(chokidar@6.0.0)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
+      '@angular-eslint/schematics': 22.9.0(@angular-eslint/template-parser@22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/types@8.77.0)(@typescript-eslint/utils@8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3))(chokidar@6.0.1)(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       '@angular-eslint/template-parser': 22.9.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/utils': 8.77.0(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
