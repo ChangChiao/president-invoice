@@ -31,6 +31,7 @@
     "@ngrx/component-store": "^21.1.1",
     "@nx/angular": "23.0.2",
     "d3": "^7.8.5",
+    "d3-transition": "^3.0.2",
     "gsap": "^3.12.2",
     "reset-css": "^5.0.2",
     "rxjs": "~7.8.0",
