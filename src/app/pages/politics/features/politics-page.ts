@@ -137,12 +137,13 @@ export class PoliticsComponent {
     this.breakpointObserver.observe([webBreakpoint]).subscribe((result) => {
       this.stretchTabs.set(!result.matches);
     });
-    const id = this.#route.snapshot.params['id'];
+    const id = this.#route.snapshot.queryParamMap.get('id');
     const index = this.findGroupIndex(id);
     this.selectedIndex.set(index);
   }
 
-  findGroupIndex(type: string) {
-    return this.politicsList.findIndex((item) => item.type === type);
+  findGroupIndex(type: string | null) {
+    const index = this.politicsList.findIndex((item) => item.type === type);
+    return Math.max(index, 0);
   }
 }
