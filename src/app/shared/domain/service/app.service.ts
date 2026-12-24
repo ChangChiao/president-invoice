@@ -24,20 +24,20 @@ export class AppService {
     .get<CountyData>(`${this.#API_PATH}/county-data.json`)
     .pipe(
       map((res) => res),
-      catchError(() => EMPTY)
+      catchError(() => EMPTY),
     );
 
   fetchTownData$ = this.#api
     .get<TownData>(`${this.#API_PATH}/town-data.json`)
     .pipe(
       map((res) => res),
-      catchError(() => EMPTY)
+      catchError(() => EMPTY),
     );
 
   fetchVillageData$ = this.#api
     .get<VillageData>(`${this.#API_PATH}/village-data.json`)
     .pipe(
       map((res) => res),
-      catchError(() => EMPTY)
+      catchError(() => EMPTY),
     );
 }

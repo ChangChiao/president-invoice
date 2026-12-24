@@ -9,7 +9,7 @@ const readAreas = (type: AreaType): Area[] => {
   const file = join(__dirname, `../../src/assets/data/${type}-data.json`);
   const { objects } = JSON.parse(readFileSync(file, 'utf-8'));
   return objects[type].geometries.map(
-    ({ properties }: { properties: Area }) => properties
+    ({ properties }: { properties: Area }) => properties,
   );
 };
 
@@ -23,10 +23,10 @@ test.describe('開票資料', () => {
     const townIdsInVillages = new Set(villages.map((item) => item['townId']));
 
     expect(
-      counties.filter((county) => !countyIdsInTowns.has(county['countyId']))
+      counties.filter((county) => !countyIdsInTowns.has(county['countyId'])),
     ).toEqual([]);
     expect(
-      towns.filter((town) => !townIdsInVillages.has(town['townId']))
+      towns.filter((town) => !townIdsInVillages.has(town['townId'])),
     ).toEqual([]);
   });
 
@@ -34,7 +34,7 @@ test.describe('開票資料', () => {
     const countyIds = new Set(counties.map((county) => county['countyId']));
 
     expect(towns.filter((town) => !countyIds.has(town['countyId']))).toEqual(
-      []
+      [],
     );
   });
 });

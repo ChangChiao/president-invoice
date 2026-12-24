@@ -29,7 +29,7 @@ export class AppComponentStore extends ComponentStore<AppState> {
   readonly loading$ = this.select(({ isLoading }) => isLoading);
   readonly initialLoad$ = this.select(({ initialLoad }) => initialLoad);
   readonly selectedAreaObj$ = this.select(
-    ({ selectedAreaObj }) => selectedAreaObj
+    ({ selectedAreaObj }) => selectedAreaObj,
   );
 
   readonly overViewType$ = this.select(({ selectedAreaObj }) => {
@@ -52,7 +52,7 @@ export class AppComponentStore extends ComponentStore<AppState> {
     }),
     {
       debounce: true,
-    }
+    },
   );
 
   readonly setMapData = this.updater((state, payload: MapState) => ({
@@ -63,13 +63,13 @@ export class AppComponentStore extends ComponentStore<AppState> {
   readonly setVoteData = this.updater((state, payload: MapState) => {
     const { county, town, village } = payload;
     const countyData = county?.objects.county.geometries.map(
-      (item) => item.properties
+      (item) => item.properties,
     );
     const townData = town?.objects.town.geometries.map(
-      (item) => item.properties
+      (item) => item.properties,
     );
     const villageData = village?.objects.village.geometries.map(
-      (item) => item.properties
+      (item) => item.properties,
     );
     const voteData = {
       county: countyData,
@@ -90,7 +90,7 @@ export class AppComponentStore extends ComponentStore<AppState> {
         ...state.selectedAreaObj,
         [payload.key]: payload.value,
       },
-    })
+    }),
   );
 
   readonly setLoading = this.updater((state, payload: boolean) => ({

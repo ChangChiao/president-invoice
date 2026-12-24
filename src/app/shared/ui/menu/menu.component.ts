@@ -8,9 +8,9 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       <nav class="menu-list">
         <ul>
           @for (item of menu; track item.url) {
-          <li class="global-section-title-lg">
-            <a [title]="item.title" [href]="item.url">{{ item.title }}</a>
-          </li>
+            <li class="global-section-title-lg">
+              <a [title]="item.title" [href]="item.url">{{ item.title }}</a>
+            </li>
           }
         </ul>
       </nav>

@@ -16,13 +16,13 @@ import { MessageComponent } from '../message/message.component';
     <div class="slogan-container">
       <img class="slogan-img" src="assets/img/vote-img.png" alt="icon" />
       @for (message of messageList; track message.id) {
-      <invoice-message
-        [id]="message.id"
-        class="global-section-title-lg"
-        [direction]="message.direction"
-        [isDark]="!!message.isDark"
-        [message]="message.content"
-      />
+        <invoice-message
+          [id]="message.id"
+          class="global-section-title-lg"
+          [direction]="message.direction"
+          [isDark]="!!message.isDark"
+          [message]="message.content"
+        />
       }
     </div>
   `,

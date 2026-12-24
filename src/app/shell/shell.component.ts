@@ -31,7 +31,7 @@ import { LoadingComponent } from '../shared/ui/loading/loading';
       </main>
       <invoice-footer></invoice-footer>
       @if (loading()) {
-      <invoice-loading [@fadeInOut]></invoice-loading>
+        <invoice-loading [@fadeInOut]></invoice-loading>
       }
     </ng-container>
   `,

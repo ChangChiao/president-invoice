@@ -11,14 +11,14 @@ import {
   template: `
     <div class="pantone">
       @for (group of pantoneList; track group) {
-      <div class="pantone-group">
-        <span class="global-body-md">{{ group.name }}</span>
-        <ul class="color-list">
-          @for (color of group.colorList; track color) {
-          <li class="color-list-item" [style.backgroundColor]="color"></li>
-          }
-        </ul>
-      </div>
+        <div class="pantone-group">
+          <span class="global-body-md">{{ group.name }}</span>
+          <ul class="color-list">
+            @for (color of group.colorList; track color) {
+              <li class="color-list-item" [style.backgroundColor]="color"></li>
+            }
+          </ul>
+        </div>
       }
     </div>
   `,

@@ -44,13 +44,15 @@ import { BarComponent } from '../bar/bar.component';
     </div>
     <div class="chart-info-avatar">
       @for (avatar of candidateList(); track avatar.name) {
-      <invoice-bar-with-avatar
-        [name]="avatar.name"
-        [avatar]="avatar.avatar"
-        [winRate]="avatar.winRate"
-        [borderColor]="avatar.borderColor"
-      />
-      } @empty { 暫無資料 }
+        <invoice-bar-with-avatar
+          [name]="avatar.name"
+          [avatar]="avatar.avatar"
+          [winRate]="avatar.winRate"
+          [borderColor]="avatar.borderColor"
+        />
+      } @empty {
+        暫無資料
+      }
     </div>
     <div class="chart-info-support">
       <span class="chart-info-support-title"> 最支持 </span>
@@ -84,15 +86,17 @@ import { BarComponent } from '../bar/bar.component';
       </div>
       <div class="chart-info-list-scroll">
         @for (zone of dataList(); track getIds(zone)) {
-        <div class="chart-info-list-item global-body-lg">
-          <div class="zone">
-            {{ getName(zone) }}
+          <div class="chart-info-list-item global-body-lg">
+            <div class="zone">
+              {{ getName(zone) }}
+            </div>
+            <div class="percentage">
+              <invoice-bar [data]="zone"></invoice-bar>
+            </div>
           </div>
-          <div class="percentage">
-            <invoice-bar [data]="zone"></invoice-bar>
-          </div>
-        </div>
-        } @empty { 暫無資料 }
+        } @empty {
+          暫無資料
+        }
       </div>
     </div>
   </div>`,
@@ -131,7 +135,7 @@ export class ChartInfoComponent implements OnChanges {
   ]);
 
   sortedCandidateList = computed(() =>
-    [...this.candidateList()].sort((a, b) => b.winRate - a.winRate)
+    [...this.candidateList()].sort((a, b) => b.winRate - a.winRate),
   );
 
   ngOnChanges(changes: SimpleChanges): void {
@@ -189,13 +193,13 @@ export class ChartInfoComponent implements OnChanges {
     }
     if (this.overViewType === 'county') {
       const newList = this.voteData?.town?.filter(
-        (item) => item.countyId === this.selectedAreaObj.county
+        (item) => item.countyId === this.selectedAreaObj.county,
       );
       if (newList) this.dataList.set(newList);
     }
     if (this.overViewType === 'town') {
       const newList = this.voteData?.village?.filter(
-        (item) => item.townId === this.selectedAreaObj.town
+        (item) => item.townId === this.selectedAreaObj.town,
       );
       if (newList) this.dataList.set(newList);
     }
